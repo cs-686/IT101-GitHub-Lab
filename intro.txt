@@ -1,2 +1,1 @@
-Hello World!
-My major is Information Systems.
+I am making changes to my new branch for the GitHub lab.
